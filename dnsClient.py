@@ -65,7 +65,7 @@ def dns_query(type, name, server):
         # QDCount (Question Count): 16 bits
         # ANCount (Answer Count): 16 bits
         # NSCount (Authority Count): 16 bits
-        # ARCount (Additional Count): 16 bits
+        # ARCount (Additional Count): 16 bitss
         
         # Example: The QR field is located in the second byte of the DNS header, with its most significant bit being the leftmost bit of this byte. Since each byte contains 8 bits, shifting the value of the QR field left by 15 bits moves it to the correct position in the 16-bit value that represents the combination of several fields in the DNS header.
 
